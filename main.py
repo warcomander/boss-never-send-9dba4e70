@@ -30,6 +30,8 @@ def validate(line):
         raise ValueError(f"line is {len(line)} characters, gate is 1..200")
     if "\n" in line or not line.strip():
         raise ValueError("line must be a single non-blank line")
+    if line != line.strip():
+        raise ValueError("line must not carry leading/trailing space")
     line.encode("utf-8")
     return line
 
