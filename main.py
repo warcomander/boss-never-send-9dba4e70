@@ -1,16 +1,17 @@
 """One line to your boss you'd never send.
 
-The scene: a five-day honeymoon the boss himself approved, interrupted
-eleven times by the same two-word text. The reply that stays deleted
-ends with the only honeymoon destination he cannot reach.
+The scene: the boss's late-night 'urgent' texts have followed the
+employee home so often that his wife hates a man she has never met.
+The deleted reply names what Greg has become in that marriage — and
+the one exit that is not available.
 """
 
 import os
 
 LINE = (
-    "You approved my 5-day honeymoon, Dave, then texted 'quick one?' "
-    "11 times to the beach I paid $2,300 to sit on — next year we're "
-    "honeymooning in a Faraday cage."
+    "Your 11:47 p.m. 'urgent' texts trained my wife to hate a man "
+    "she's never met, Greg — congratulations, you're the third person "
+    "in my marriage, and the only one I can't divorce."
 )
 
 

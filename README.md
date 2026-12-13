@@ -9,7 +9,8 @@ Entry for the make.fun bounty
 one line, at most 200 characters, that you would say to your boss if
 there were no consequences.
 
-`main.py` writes the line to `/output/entry.txt`. The scene is a
-five-day honeymoon the boss approved and then interrupted eleven times
-with the same two-word text; the deleted reply ends with the one
-honeymoon destination no text can reach.
+`main.py` writes the line to `/output/entry.txt`. The scene is the
+boss's late-night 'urgent' texts following the employee home until his
+wife hates a man she has never met; the deleted reply names what the
+boss has become in that marriage, and the one exit that is not
+available.
